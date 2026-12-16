@@ -6,10 +6,10 @@ Installed-Size: 127184
 Depends: systemd, python3, curl, ca-certificates, iproute2, tar, gzip, libssl3t64 | libssl3 | libssl1.1, libstdc++6, zlib1g
 Recommends: nginx, docker.io, ufw, fail2ban, certbot, unattended-upgrades
 Filename: pool/main/z/zhentinel/zhentinel_1.0.3_amd64.deb
-Size: 42468600
-MD5sum: 15ab27c5f9d8472230056805d6481312
-SHA1: 3a4a5e11233385b099b1f1f07d7da48dd2e53d60
-SHA256: a769ab60895fde27abc4ce8f51bbdf9511cbe144a0e5231ffd52505186e9a368
+Size: 42468888
+MD5sum: a6b55500bf39b202233fe366f76d4871
+SHA1: 5e3beafa8cb2b79b8bbb4d9728d7a4ace9324a14
+SHA256: ca805f8d125a61de8b394e4f0d8f1a82ac8ee43fe7c991481523fff94e5d5d7f
 Section: admin
 Priority: optional
 Homepage: https://github.com/Zhnnyyy/Zhentinel.Web

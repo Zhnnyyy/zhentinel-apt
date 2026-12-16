@@ -3,12 +3,13 @@ set -euo pipefail
 
 # Zhentinel APT Repository Setup & Installer
 # Usage:
-#   curl -fsSL https://zhnnyyy.github.io/Zhentinel.Web/install.sh | sudo bash
+#   curl -fsSL https://raw.githubusercontent.com/Zhnnyyy/zhentinel-apt/gh-pages/install.sh | sudo bash
 
-APT_REPO_URL="${ZHENTINEL_APT_URL:-https://raw.githubusercontent.com/Zhnnyyy/zhentinel-apt/gh-pages}"
-if [ "$APT_REPO_URL" = "https://raw.githubusercontent.com/Zhnnyyy/zhentinel-apt/gh-pages" ] || [ -z "$APT_REPO_URL" ]; then
-    APT_REPO_URL="https://zhnnyyy.github.io/Zhentinel.Web"
+DEFAULT_APT_URL="https://raw.githubusercontent.com/Zhnnyyy/zhentinel-apt/gh-pages"
+if [[ "$DEFAULT_APT_URL" != http* ]]; then
+    DEFAULT_APT_URL="https://raw.githubusercontent.com/Zhnnyyy/zhentinel-apt/gh-pages"
 fi
+APT_REPO_URL="${ZHENTINEL_APT_URL:-$DEFAULT_APT_URL}"
 APT_REPO_URL="${APT_REPO_URL%/}"
 
 if [ "$(id -u)" -ne 0 ]; then
