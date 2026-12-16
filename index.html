@@ -14,10 +14,10 @@
   <h1>Zhentinel APT Repository</h1>
   <p>Latest version: <strong>v1.0.3</strong> (<code>amd64</code> &amp; <code>arm64</code>)</p>
   <h3>Quick 1-Line Install (Debian / Ubuntu)</h3>
-  <pre><code>curl -fsSL https://zhnnyyy.github.io/zhentinel-apt/install.sh | sudo bash</code></pre>
+  <pre><code>curl -fsSL https://raw.githubusercontent.com/Zhnnyyy/zhentinel-apt/gh-pages/install.sh | sudo bash</code></pre>
   <h3>Manual APT Setup</h3>
-  <pre><code>curl -fsSL https://zhnnyyy.github.io/zhentinel-apt/zhentinel.gpg | sudo gpg --dearmor -o /usr/share/keyrings/zhentinel.gpg
-echo "deb [signed-by=/usr/share/keyrings/zhentinel.gpg] https://zhnnyyy.github.io/zhentinel-apt stable main" | sudo tee /etc/apt/sources.list.d/zhentinel.list
+  <pre><code>curl -fsSL https://raw.githubusercontent.com/Zhnnyyy/zhentinel-apt/gh-pages/zhentinel.gpg | sudo gpg --dearmor -o /usr/share/keyrings/zhentinel.gpg
+echo "deb [signed-by=/usr/share/keyrings/zhentinel.gpg] https://raw.githubusercontent.com/Zhnnyyy/zhentinel-apt/gh-pages stable main" | sudo tee /etc/apt/sources.list.d/zhentinel.list
 sudo apt update &amp;&amp; sudo apt install -y zhentinel</code></pre>
 </body>
 </html>

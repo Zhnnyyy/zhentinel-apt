@@ -5,8 +5,8 @@ set -euo pipefail
 # Usage:
 #   curl -fsSL https://zhnnyyy.github.io/Zhentinel.Web/install.sh | sudo bash
 
-APT_REPO_URL="${ZHENTINEL_APT_URL:-https://zhnnyyy.github.io/zhentinel-apt}"
-if [ "$APT_REPO_URL" = "https://zhnnyyy.github.io/zhentinel-apt" ] || [ -z "$APT_REPO_URL" ]; then
+APT_REPO_URL="${ZHENTINEL_APT_URL:-https://raw.githubusercontent.com/Zhnnyyy/zhentinel-apt/gh-pages}"
+if [ "$APT_REPO_URL" = "https://raw.githubusercontent.com/Zhnnyyy/zhentinel-apt/gh-pages" ] || [ -z "$APT_REPO_URL" ]; then
     APT_REPO_URL="https://zhnnyyy.github.io/Zhentinel.Web"
 fi
 APT_REPO_URL="${APT_REPO_URL%/}"
