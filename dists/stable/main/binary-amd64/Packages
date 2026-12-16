@@ -40,3 +40,24 @@ Description: Zhentinel Linux Server Management & DevOps Control Panel
  SSL certificates, firewalls, Fail2ban, live logs, MinIO S3 storage, backups,
  and real-time system telemetry.
 
+Package: zhentinel
+Version: 1.0.5
+Architecture: amd64
+Maintainer: Zhentinel <admin@zhentinel.local>
+Installed-Size: 127188
+Depends: systemd, openssh-server, python3, curl, ca-certificates, iproute2, tar, gzip, libssl3t64 | libssl3 | libssl1.1, libstdc++6, zlib1g
+Recommends: nginx, docker.io, ufw, fail2ban, certbot, unattended-upgrades
+Filename: pool/main/z/zhentinel/zhentinel_1.0.5_amd64.deb
+Size: 42469476
+MD5sum: f5668c9ade065c4c0a41697e28e5c00b
+SHA1: 41e3612a6cfcbff883f3903fd3e8122048a406ad
+SHA256: 54648d9fc07b4d359f0ef22ff4cea679c94d591a2a5f60bbd77c569419b6f67a
+Section: admin
+Priority: optional
+Homepage: https://github.com/Zhnnyyy/Zhentinel.Web
+Description: Zhentinel Linux Server Management & DevOps Control Panel
+ Self-hosted Linux server control panel for managing Docker containers,
+ Compose stacks, Blue-Green deployments, Nginx reverse proxies, Let's Encrypt
+ SSL certificates, firewalls, Fail2ban, live logs, MinIO S3 storage, backups,
+ and real-time system telemetry.
+
