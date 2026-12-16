@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: Zhentinel
+Label: Zhentinel APT Repository
+Suite: stable
+Codename: stable
+Version: 1.0.3
+Architectures: amd64 arm64
+Components: main
+Description: Official APT repository for Zhentinel Linux Server Management Portal
+Date: Wed, 16 Dec 2026 01:15:06 +0000
+MD5Sum:
+ 4410ac39809f620ac00780735dd5cd00              260 Release
+ 21990637fbc0e4824a63a9df9b692f76              972 main/binary-amd64/Packages
+ 378dc51780ec32b244ff7db280431d2d              665 main/binary-amd64/Packages.gz
+ 721f77de1d0c169b48d0c6779da55ce0              972 main/binary-arm64/Packages
+ 55724b42218cf96d04e606fc101ebee7              671 main/binary-arm64/Packages.gz
+SHA1:
+ 82d16c4b63e7d225f95f2b7a91e6f217ca1be176              260 Release
+ b2e5b2f9f6aa31bf5772add5604aaef53a70eafc              972 main/binary-amd64/Packages
+ cd433c0459319baafcc506f96473dbe466d90b36              665 main/binary-amd64/Packages.gz
+ 78960c1072d5af09fb55d43608240a31b94873a8              972 main/binary-arm64/Packages
+ bc1634dfc8fb69be2944aeb6ffac93bc516972b1              671 main/binary-arm64/Packages.gz
+SHA256:
+ 708992a413da4d64680581d956ae6c1cfc5deecd0216414cbbd029f7ad7701e5              260 Release
+ 76eb6909cd5b825f3b85f3874b09603f8a0d155d35d32615e22bd6bfbcdd8758              972 main/binary-amd64/Packages
+ 1ff046a6623b89c38b0f22674f6c5e3291b8af066de52153d5aa84dcceb02850              665 main/binary-amd64/Packages.gz
+ 33d17b2f9ec9dc43371a3ab14f6a7b33e512cecfa85fc3375393a42dcb6a8c10              972 main/binary-arm64/Packages
+ 6fdc9dcaa4cbad0e02a07093603c8f386bbc881a5fd6dc570e9fbd62e7818c7a              671 main/binary-arm64/Packages.gz
+SHA512:
+ 3eab31ddf05a4c75c3a49ad698c6f14249d6922287eb3f105878c87b3cc39097fcd98e322415c137cb3f9cfea2bceccf530fffea0eb6b45ec842bb756480b3f0              260 Release
+ c1b6acce3627517d694f45186106203a7ab49edfcb4cff42bd7e933b924ecbc0ec857a2654da133955b3913e2dba3b42015c969845cc716c5690638ff4a03bac              972 main/binary-amd64/Packages
+ 17485efbc120231bf3dd76485c8a339d6a70224a49a1c8579dbb4da2f2d6c3b2bd334cb2bef223e1a1bc306263fd527b7fd980a58fd81a05b859887dcee371d6              665 main/binary-amd64/Packages.gz
+ 79789b84e0d437da3b873031281b316e8089eae2020d932f01297258d5e4c1497b5cedc33f1841d1d389c124e7e2fab253787da4afddea12bac97fd1286fa0b4              972 main/binary-arm64/Packages
+ f549c0610575d75e711fc98d5e9d909e5b72498d2d9a09c2e869266bc815ff1ca2c1a4ee6ec0dad862eaf446e729a928ec5c69a3d174164f84e3d8bb68a1a961              671 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEclshZxCxc78MiiphWhDWrB7IU9UFAmsh5hoACgkQWhDWrB7I
+U9UDexAAkuJduGlL4XB9fzHDyc1C3Y4KphmJGPwUCk0WTmQ713ceaDLLyzAJ5Xiw
+pJEmA15CW0wsHQJsaUFHtoWRkjSK/rvAoCvVkDd/NaEyF36bGRgrzLMD+nFriVkH
+/zgWLHVZ/n8m5GA6K3sOnnfrJk3B63lo9BRSGZzKQ7aRqIDZsW4elwOSV2eIYtBw
+vnNixsYQanE4yxuvq6gFqhbZZwsUUzV155FQ9ghk9SdGlMl9jJRsoPwM9tDTmnLg
+SEDZ78dLfhDSSmX4wNs8tVpHxKV+RPThL9SEBQ5gjibFsrwNKMQH3NUyaOUP/9Xu
+/fwj8msB1agzoWdjBx4IKqUqsyPmHs6Sllygbd2qmC7McIvh75S4OZEfpVHoWRMy
+Z5CRbdEiNT2OM4UXU3akKST+zjNpUn/e4Wt5mCtYLvGJOz0AkjFFgz9mJ168nW4z
+TPaom1jRN48xGU1EP9AGrhred2sOYNLl6w6bj+PvsRbY34MN4N4+VNi27p7FYHDC
+LsqfEiz1h7agqCMP2pYXJZbKSYF+F6oesN7IruU1cYtGUhiMhHXaHKq3YyKnp4Ct
+4FCs6nqEZOuWjOZ5UupU2pgVy9W5/xqL2YIAs9vvPubdX8QehTnggKII1Gy8xrjp
+P5C21q0jzMBdfMGVZNKbA8ERmzNUHz93aunkkzHOYMvIHDXvsfw=
+=Xr9i
+-----END PGP SIGNATURE-----

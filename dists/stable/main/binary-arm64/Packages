@@ -1,0 +1,21 @@
+Package: zhentinel
+Version: 1.0.3
+Architecture: arm64
+Maintainer: Zhentinel <admin@zhentinel.local>
+Installed-Size: 135972
+Depends: systemd, python3, curl, ca-certificates, iproute2, tar, gzip, libssl3t64 | libssl3 | libssl1.1, libstdc++6, zlib1g
+Recommends: nginx, docker.io, ufw, fail2ban, certbot, unattended-upgrades
+Filename: pool/main/z/zhentinel/zhentinel_1.0.3_arm64.deb
+Size: 39678388
+MD5sum: 3bf17b824facfd37902605855267efdf
+SHA1: 8905008ee38221f8f70606522d43330162a7cf6d
+SHA256: f834c5c42487f4d0cfd385b2c39eddf637dd31a24356342f44e5e6924e660900
+Section: admin
+Priority: optional
+Homepage: https://github.com/Zhnnyyy/Zhentinel.Web
+Description: Zhentinel Linux Server Management & DevOps Control Panel
+ Self-hosted Linux server control panel for managing Docker containers,
+ Compose stacks, Blue-Green deployments, Nginx reverse proxies, Let's Encrypt
+ SSL certificates, firewalls, Fail2ban, live logs, MinIO S3 storage, backups,
+ and real-time system telemetry.
+

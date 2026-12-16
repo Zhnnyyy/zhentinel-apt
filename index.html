@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Zhentinel APT Repository</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0d1117; color: #e6edf3; max-width: 780px; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6; }
+    pre { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 1rem; overflow-x: auto; color: #79c0ff; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    h1 { color: #a78bfa; }
+  </style>
+</head>
+<body>
+  <h1>Zhentinel APT Repository</h1>
+  <p>Latest version: <strong>v1.0.3</strong> (<code>amd64</code> &amp; <code>arm64</code>)</p>
+  <h3>Quick 1-Line Install (Debian / Ubuntu)</h3>
+  <pre><code>curl -fsSL https://zhnnyyy.github.io/zhentinel-apt/install.sh | sudo bash</code></pre>
+  <h3>Manual APT Setup</h3>
+  <pre><code>curl -fsSL https://zhnnyyy.github.io/zhentinel-apt/zhentinel.gpg | sudo gpg --dearmor -o /usr/share/keyrings/zhentinel.gpg
+echo "deb [signed-by=/usr/share/keyrings/zhentinel.gpg] https://zhnnyyy.github.io/zhentinel-apt stable main" | sudo tee /etc/apt/sources.list.d/zhentinel.list
+sudo apt update &amp;&amp; sudo apt install -y zhentinel</code></pre>
+</body>
+</html>
